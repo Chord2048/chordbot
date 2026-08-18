@@ -1,3 +1,5 @@
+
+
 # Chord Code 🤖
 
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -10,7 +12,7 @@
 
 ⚠️ 项目当前仍处于规范性和稳定性建设中
 
-[![示意图](https://picui.ogmua.cn/s1/2026/03/18/69b97ede1d703.webp)](https://picui.ogmua.cn/s1/2026/03/18/69b97ede1d703.webp)
+[![示意图](https://picui.ogmua.cn/s1/2026-03-18/69b97ede1d703.webp)](https://picui.ogmua.cn/s1/2026-03-18/69b97ede1d703.webp)
 Chord Code 既可以直接作为你的个人 AI 助手，也适合作为二次开发底座，用来构建面向代码、知识、自动化工作流的智能系统。
 
 ## ✨ 为什么是 Chord Code
@@ -53,7 +55,7 @@ uv sync
 
 ### 3. 初始化配置
 
-Chord Code 当前使用 **YAML 配置文件**，不再依赖 `.env`。
+Chord Code 当前使用 **YAML 配置文件**（也支持 JSON），不再依赖 `.env`。
 
 ```bash
 mkdir -p ~/.chordcode
